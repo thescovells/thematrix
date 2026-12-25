@@ -1,0 +1,12 @@
+.DS_Store
+config.local.php
+uploads/*
+!uploads/.htaccess
+functional_spec.md
+table_definitions.md
+# Client-specific local data files (never commit to public repo)
+spark_nz_initiatives.sql
+deck3_spark_nz_initiatives.sql
+update_deck3_card_descriptions.sql
+current_bau_initiatives.md
+roadmap_initiatives.md

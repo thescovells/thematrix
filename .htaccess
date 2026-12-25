@@ -1,0 +1,13 @@
+# The Matrix — Subdirectory Security & Isolation (/thematrix/)
+Options -Indexes
+
+# Prevent direct HTTP access to sensitive config, SQL, and dotfiles
+<FilesMatch "^(config(\.local|\.example)?\.php|.*\.(sql|md)|\..*)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
