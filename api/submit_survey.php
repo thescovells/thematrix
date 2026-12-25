@@ -112,7 +112,7 @@ try {
     // Set cookie on respondent's browser
     setcookie('thematrix_survey_' . $slug . '_completed', '1', [
         'expires' => time() + (86400 * 365),
-        'path' => '/thematrix/',
+        'path' => '/plot-twist/',
         'secure' => (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (isset($_SERVER['SERVER_PORT']) && $_SERVER['SERVER_PORT'] == 443),
         'httponly' => true,
         'samesite' => 'Lax'

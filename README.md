@@ -1,10 +1,10 @@
-# The Matrix — Interactive 2D & 3D Spatial Idea & Consensus Studio
+# Plot Twist — Interactive 2D & 3D Spatial Idea & Consensus Studio
 
-**The Matrix** is an open-source, multi-tenant platform for evaluating, scoring, and visualizing concepts across bespoke dimensions on interactive 2D and 3D matrices—complete with custom quadrants, matrix presets, collaborative survey waves, and Delphi consensus range (Convex Hull) visualization.
+**Plot Twist** is an open-source, multi-tenant platform for evaluating, scoring, and visualizing concepts across bespoke dimensions on interactive 2D and 3D matrices—complete with custom quadrants, matrix presets, collaborative survey waves, and Delphi consensus range (Convex Hull) visualization.
 
 > **The Unscrapable Insight:** Two ideas can land on the exact same spot on a 2×2 matrix for completely opposite reasons: everyone agreed on one, while half the room loved and half hated the other. Plotting the convex hull of disagreement turns silent compromises into honest strategic conversations.
 
-- **Live App:** [scovell.xyz/thematrix](https://scovell.xyz/thematrix/)
+- **Live App:** [scovell.xyz/plot-twist](https://scovell.xyz/plot-twist/)
 - **All Tools:** [scovell.xyz/tools-database](https://scovell.xyz/tools-database/)
 - **Source Code License:** GPL 3.0
 - **Written & Visual Content License:** CC BY-SA 4.0
@@ -24,13 +24,13 @@
 
 ## API Overview
 
-Modular JSON endpoints under `/thematrix/api/`:
+Modular JSON endpoints under `/plot-twist/api/`:
 - `api/request_magic_link.php` & `api/auth.php` — Magic links, 6-digit OTP verification, session check, logout.
 - `api/projects.php` & `api/seed_demo.php` — Project CRUD, public share tokens, and 1-click demo seeding.
 - `api/cards.php`, `api/dimensions.php`, `api/presets.php` — Deck cards (with image upload), custom axes, and saved 2D/3D cuts.
 - `api/surveys.php`, `api/submit_survey.php`, `api/rate_direct.php`, `api/matrix_data.php` — Survey waves, scoring, and aggregated consensus data.
 
-Visit `/thematrix/api.php` in a browser for the formatted API reference.
+Visit `/plot-twist/api.php` in a browser for the formatted API reference.
 
 ---
 
@@ -41,4 +41,4 @@ Visit `/thematrix/api.php` in a browser for the formatted API reference.
 - **Configuration:**
   - Inside `scovell.xyz`, `config.php` automatically loads `../api/db-config.php`.
   - For standalone hosting, copy `config.example.php` to `config.local.php` and define `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASS`.
-- **Cross-App Isolation:** Session cookie `thematrix_session` is strictly scoped to `/thematrix/` (`HttpOnly`, `SameSite=Lax`), client storage uses the `thematrix_` prefix, and `.htaccess` blocks direct HTTP access to config/SQL files and script execution in `uploads/`.
+- **Cross-App Isolation:** Session cookie `plot_twist_session` is strictly scoped to `/plot-twist/` (`HttpOnly`, `SameSite=Lax`), all state-changing POST requests require a session CSRF token (`X-CSRF-Token`), and `.htaccess` blocks direct HTTP access to config/SQL/dotfiles and script execution in `uploads/`.

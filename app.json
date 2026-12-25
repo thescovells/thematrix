@@ -1,0 +1,16 @@
+{
+  "slug": "plot-twist",
+  "name": "Plot Twist",
+  "tagline": "2D & 3D Spatial Consensus Studio",
+  "category": "Cognitive Jamming",
+  "image_url": "assets/cards/plot-twist.png",
+  "insight_text": "Two ideas can land on the exact same spot on a 2x2 matrix for completely opposite reasons: everyone agreed on one, while half the room loved and half hated the other. Plotting the convex hull of disagreement turns silent compromises into honest strategic conversations.",
+  "what_it_does": "An interactive 2D and 3D spatial scoring studio that lets teams evaluate ideas across bespoke dimensions, collect independent survey scores, and visualize exact consensus clouds—not just sterile averages.",
+  "how_it_works": "Build a deck of initiatives and define bespoke Bipolar, Numeric, or Likert dimensions. Share a no-login survey wave link to capture scores and confidence levels, then explore interactive 2D quadrants, a 3D Three.js cube, and Convex Hull disagreement clouds.",
+  "version": "1.0.0",
+  "status": "live",
+  "github_link": "https://github.com/thescovells/plot-twist",
+  "live_link": "https://scovell.xyz/plot-twist/",
+  "table_prefix": "thematrix_",
+  "license": "GPL-3.0"
+}

@@ -85,7 +85,7 @@ try {
             'id' => get_uuid(),
             'title' => 'AI Creative Brief Generator',
             'description' => 'A SaaS micro-tool for agency strategists to instantly turn raw client discovery notes into structured creative briefs.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80',
             'color' => '#6366f1',
             'order' => 1
@@ -94,7 +94,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Curated Micro-Influencer Collective',
             'description' => 'Vetted network of niche micro-creators with direct performance-based booking for boutique brands.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80',
             'color' => '#ec4899',
             'order' => 2
@@ -103,7 +103,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Virtual WebGL Product Showroom',
             'description' => 'Interactive 3D photorealistic digital showrooms for luxury goods, automotive, and interior design clients.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=80',
             'color' => '#10b981',
             'order' => 3
@@ -112,7 +112,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Subscription Cold Brew D2C Brand',
             'description' => 'In-house coffee venture testing branding, packaging, and Shopify subscription funnel optimization in real-time.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80',
             'color' => '#f59e0b',
             'order' => 4
@@ -121,7 +121,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Real-Time Sentiment Matrix Tool',
             'description' => 'Live stakeholder alignment software to map consensus on creative pitches during board presentations.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80',
             'color' => '#3b82f6',
             'order' => 5
@@ -130,7 +130,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Design System Tokens as a Service',
             'description' => 'Automated Figma-to-Code sync engine that keeps enterprise brand design tokens harmonized across platforms.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=400&q=80',
             'color' => '#8b5cf6',
             'order' => 6
@@ -139,7 +139,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Augmented Reality Packaging Portals',
             'description' => 'QR-activated WebAR stories on retail physical packaging without requiring any app download.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=400&q=80',
             'color' => '#14b8a6',
             'order' => 7
@@ -148,7 +148,7 @@ try {
             'id' => get_uuid(),
             'title' => 'Agency Alumni Talent Guild',
             'description' => 'Curated network of past agency teammates for flexible contractor surge capacity during high-demand campaigns.',
-            'url' => 'https://scovell.xyz/thematrix',
+            'url' => 'https://scovell.xyz/plot-twist',
             'image_url' => 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=80',
             'color' => '#64748b',
             'order' => 8

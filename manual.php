@@ -1,6 +1,6 @@
 <?php
-$app_slug = 'thematrix';
-$page_title = 'Facilitator Manual - The Matrix';
+$app_slug = 'plot-twist';
+$page_title = 'Facilitator Manual - Plot Twist';
 require_once __DIR__ . '/header.php';
 ?>
 
@@ -22,7 +22,7 @@ require_once __DIR__ . '/header.php';
                 <h3 class="font-display font-black text-2xl uppercase">Sign In &amp; Start a Project</h3>
             </div>
             <ul class="space-y-2.5 text-gray-700 text-sm leading-relaxed list-disc list-inside">
-                <li><strong>Passwordless Magic Link + 6-Digit Code:</strong> Enter any email on <a href="/thematrix/login.php" class="text-brand-orange underline font-semibold">/thematrix/login.php</a>. Click the confirmation link or enter the 6-digit code from your email (built to survive corporate email link scanners).</li>
+                <li><strong>Passwordless Magic Link + 6-Digit Code:</strong> Enter any email on <a href="/plot-twist/login.php" class="text-brand-orange underline font-semibold">/plot-twist/login.php</a>. Click the confirmation link or enter the 6-digit code from your email (built to survive corporate email link scanners).</li>
                 <li><strong>Try the 1-Click Demo:</strong> Click <em>Load Demo Agency Project</em> on the Dashboard to generate 8 sample cards, 4 dimensions, 3 presets, and 6 simulated respondent evaluations immediately.</li>
             </ul>
         </div>
@@ -45,7 +45,7 @@ require_once __DIR__ . '/header.php';
                 <h3 class="font-display font-black text-2xl uppercase">Run a Survey Wave</h3>
             </div>
             <ul class="space-y-2.5 text-gray-700 text-sm leading-relaxed list-disc list-inside">
-                <li><strong>Create a Shareable Survey:</strong> Open the Surveys tab, generate a link (<code class="bg-gray-100 px-1.5 py-0.5 text-xs">/thematrix/survey.php?slug=...</code>), and send it to stakeholders before or during your workshop.</li>
+                <li><strong>Create a Shareable Survey:</strong> Open the Surveys tab, generate a link (<code class="bg-gray-100 px-1.5 py-0.5 text-xs">/plot-twist/survey.php?slug=...</code>), and send it to stakeholders before or during your workshop.</li>
                 <li><strong>Capture Certainty &amp; Notes:</strong> Respondents score card-by-card without needing an account, choosing their confidence level (Gut Feel / Moderate / High Confidence) and leaving qualitative notes.</li>
             </ul>
         </div>
@@ -63,10 +63,10 @@ require_once __DIR__ . '/header.php';
         </div>
 
         <div class="pt-4 flex flex-wrap gap-4">
-            <a href="/thematrix/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
-                Open The Matrix &rarr;
+            <a href="/plot-twist/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
+                Open Plot Twist &rarr;
             </a>
-            <a href="/thematrix/api.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
+            <a href="/plot-twist/api.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
                 API &amp; Agent Docs
             </a>
         </div>

@@ -1,8 +1,8 @@
-# The Matrix — Subdirectory Security & Isolation (/thematrix/)
+# Plot Twist — Subdirectory Security & Isolation (/plot-twist/)
 Options -Indexes
 
 # Prevent direct HTTP access to sensitive config, SQL, and dotfiles
-<FilesMatch "^(config(\.local|\.example)?\.php|.*\.(sql|md)|\..*)$">
+<FilesMatch "^(config(\.local|\.example)?\.php|.*\.(sql|sqlite.*|md|log)|\..*)$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
@@ -11,3 +11,17 @@ Options -Indexes
         Deny from all
     </IfModule>
 </FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /plot-twist/
+
+    # Block hidden dotfiles/directories including .git, .env, .vscode
+    RewriteRule (^|/)\.(git|env|vscode) - [F,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

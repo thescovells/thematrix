@@ -10,14 +10,15 @@ $userEmail = $_SESSION['thematrix_email'] ?? '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Matrix - Projects Dashboard</title>
+    <title>Plot Twist - Projects Dashboard</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
 
-    <?php $app_slug = 'thematrix'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
+    <?php $app_slug = 'plot-twist'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
 
     <!-- Navbar -->
     <nav class="bg-slate-900 border-b border-slate-800 sticky top-0 z-30">
@@ -28,12 +29,12 @@ $userEmail = $_SESSION['thematrix_email'] ?? '';
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
                     </svg>
                 </div>
-                <span class="text-xl font-black tracking-tight text-white">THE MATRIX</span>
+                <span class="text-xl font-black tracking-tight text-white">PLOT TWIST</span>
                 <span class="hidden sm:inline-block px-2.5 py-0.5 text-[10px] font-bold bg-indigo-950 border border-indigo-700/60 text-indigo-300 rounded-full uppercase tracking-wider">Open Source</span>
                 <div class="hidden md:flex items-center space-x-4 ml-4 pl-4 border-l border-slate-800 text-xs font-semibold text-slate-400">
-                    <a href="/thematrix/manual.php" class="hover:text-white transition">Manual</a>
-                    <a href="/thematrix/about.php" class="hover:text-white transition">About</a>
-                    <a href="/thematrix/api.php" class="hover:text-white transition">API</a>
+                    <a href="/plot-twist/manual.php" class="hover:text-white transition">Manual</a>
+                    <a href="/plot-twist/about.php" class="hover:text-white transition">About</a>
+                    <a href="/plot-twist/api.php" class="hover:text-white transition">API</a>
                 </div>
             </div>
 
@@ -142,9 +143,9 @@ $userEmail = $_SESSION['thematrix_email'] ?? '';
             <div class="flex flex-wrap gap-4 uppercase tracking-wider text-[11px] font-semibold">
                 <a href="/tools-database/" class="hover:text-white">All Tools</a>
                 <a href="/about.php" class="hover:text-white">About</a>
-                <a href="/help.php?app=thematrix" class="hover:text-white">Get Help</a>
+                <a href="/help.php?app=plot-twist" class="hover:text-white">Get Help</a>
                 <a href="/privacy.php" class="hover:text-white">Privacy</a>
-                <a href="https://github.com/thescovells/thematrix" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-white">GitHub</a>
+                <a href="https://github.com/thescovells/plot-twist" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-white">GitHub</a>
             </div>
         </div>
     </footer>

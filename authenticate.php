@@ -1,6 +1,6 @@
 <?php
 // ====================================================================
-// The Matrix - Magic Link Authentication Handler
+// Plot Twist - Magic Link Authentication Handler
 // Protects against corporate email scanners by requiring an opt-in confirmation click
 // ====================================================================
 
@@ -46,6 +46,7 @@ try {
     // POST REQUEST: The actual human user clicked "Confirm & Sign In"
     // -------------------------------------------------------------
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        verify_csrf();
         // Consume token to prevent replay
         $stmtClear = $pdo->prepare("UPDATE thematrix_users SET magic_link_hash = NULL, token_expires_at = NULL WHERE id = ?");
         $stmtClear->execute([$user['id']]);
@@ -81,7 +82,7 @@ function renderConfirmationPage($email, $name, $token) {
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Confirm Sign-In - The Matrix</title>
+        <title>Confirm Sign-In - Plot Twist</title>
         <script src="https://cdn.tailwindcss.com"></script>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
         <style>body { font-family: 'Inter', sans-serif; }</style>
@@ -109,11 +110,12 @@ function renderConfirmationPage($email, $name, $token) {
                 </div>
 
                 <form method="POST" action="authenticate.php">
+                    <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(csrf_token(), ENT_QUOTES, 'UTF-8'); ?>">
                     <input type="hidden" name="email" value="<?php echo htmlspecialchars($email); ?>">
                     <input type="hidden" name="token" value="<?php echo htmlspecialchars($token); ?>">
 
                     <button type="submit" autofocus class="w-full bg-gradient-to-r from-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 text-white font-bold py-3 px-4 rounded-xl shadow-lg shadow-indigo-600/30 transition-all text-sm flex items-center justify-center gap-2 transform active:scale-95">
-                        <span>Continue to The Matrix</span>
+                        <span>Continue to Plot Twist</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </button>
                 </form>
@@ -136,7 +138,7 @@ function renderErrorPage($title, $message) {
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title><?php echo htmlspecialchars($title); ?> - The Matrix</title>
+        <title><?php echo htmlspecialchars($title); ?> - Plot Twist</title>
         <script src="https://cdn.tailwindcss.com"></script>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
         <style>body { font-family: 'Inter', sans-serif; }</style>

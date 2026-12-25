@@ -38,7 +38,8 @@ $dimensions = $stmtDims->fetchAll();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo htmlspecialchars($survey['title']); ?> - The Matrix Survey</title>
+    <title><?php echo htmlspecialchars($survey['title']); ?> - Plot Twist Survey</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -199,7 +200,7 @@ $dimensions = $stmtDims->fetchAll();
 
     <!-- Footer -->
     <footer class="bg-slate-900 border-t border-slate-800 py-3 text-center text-[11px] text-slate-400">
-        Powered by The Matrix &bull; Interactive Spatial Consensus Platform &bull; <a href="/" class="text-indigo-400 hover:underline">TheScovells</a> &bull; <a href="/tools-database/" class="text-slate-400 hover:underline">All Tools</a>
+        Powered by Plot Twist &bull; Interactive Spatial Consensus Platform &bull; <a href="/" class="text-indigo-400 hover:underline">TheScovells</a> &bull; <a href="/tools-database/" class="text-slate-400 hover:underline">All Tools</a>
     </footer>
 
     <script>

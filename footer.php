@@ -1,14 +1,14 @@
 <?php
 /**
- * The Matrix - App-Specific Footer
+ * Plot Twist - App-Specific Footer
  */
-$app_slug = 'thematrix';
+$app_slug = 'plot-twist';
 ?>
     <footer class="bg-brand-dark text-gray-400 py-12 px-6 border-t-8 border-brand-orange mt-auto">
         <div class="max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-10">
                 <div>
-                    <h3 class="font-display font-black text-xl text-white uppercase tracking-tighter mb-2">The Matrix</h3>
+                    <h3 class="font-display font-black text-xl text-white uppercase tracking-tighter mb-2">Plot Twist</h3>
                     <p class="text-sm max-w-md">Interactive 2D &amp; 3D spatial idea scoring, collaborative survey waves, and Delphi consensus range mapping.</p>
                 </div>
 
@@ -16,7 +16,7 @@ $app_slug = 'thematrix';
                     <?php require_once __DIR__ . '/../components/footer-links.php'; ?>
                     <div class="flex flex-wrap gap-6 text-xs font-bold uppercase tracking-wider">
                         <a href="/about.php" class="text-gray-400 hover:text-brand-orange transition-colors">About TheScovells</a>
-                        <a href="https://github.com/thescovells/thematrix" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:text-white transition-colors">Fork on GitHub &rarr;</a>
+                        <a href="https://github.com/thescovells/plot-twist" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:text-white transition-colors">Fork on GitHub &rarr;</a>
                     </div>
                 </div>
             </div>

@@ -11,13 +11,14 @@ if (is_authenticated()) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign In - The Matrix</title>
+    <title>Sign In - Plot Twist</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col relative overflow-x-hidden">
-    <?php $app_slug = 'thematrix'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
+    <?php $app_slug = 'plot-twist'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
     <div class="flex-grow flex flex-col justify-center items-center px-4 sm:px-6 py-10 relative">
 
     <!-- Ambient background glows -->
@@ -32,7 +33,7 @@ if (is_authenticated()) {
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
                 </svg>
             </div>
-            <h1 class="text-3xl font-extrabold tracking-tight text-white">THE MATRIX</h1>
+            <h1 class="text-3xl font-extrabold tracking-tight text-white">PLOT TWIST</h1>
             <p class="text-slate-400 text-sm mt-1">Interactive 2D & 3D Spatial Idea & Consensus Mapping</p>
         </div>
 
@@ -151,15 +152,15 @@ if (is_authenticated()) {
 
         <div class="text-center mt-6 text-xs text-slate-400 space-y-2">
             <div>
-                <a href="/thematrix/about.php" class="text-indigo-400 hover:underline">About</a> &bull;
-                <a href="/thematrix/manual.php" class="text-indigo-400 hover:underline">Manual</a> &bull;
-                <a href="/thematrix/api.php" class="text-indigo-400 hover:underline">API Docs</a> &bull;
+                <a href="/plot-twist/about.php" class="text-indigo-400 hover:underline">About</a> &bull;
+                <a href="/plot-twist/manual.php" class="text-indigo-400 hover:underline">Manual</a> &bull;
+                <a href="/plot-twist/api.php" class="text-indigo-400 hover:underline">API Docs</a> &bull;
                 <a href="/tools-database/" class="text-slate-400 hover:underline">All Tools</a> &bull;
-                <a href="/help.php?app=thematrix" class="text-slate-400 hover:underline">Get Help</a>
+                <a href="/help.php?app=plot-twist" class="text-slate-400 hover:underline">Get Help</a>
             </div>
             <div class="text-[11px] text-slate-500">
                 Built with joyful friction by <a href="/" class="text-slate-300 hover:underline">TheScovells</a> &bull;
-                <a href="https://github.com/thescovells/thematrix" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:underline">GitHub (GPL 3.0)</a> &bull;
+                <a href="https://github.com/thescovells/plot-twist" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:underline">GitHub (GPL 3.0)</a> &bull;
                 <a href="/privacy.php" class="text-slate-400 hover:underline">Privacy</a>
             </div>
         </div>

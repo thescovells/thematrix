@@ -26,7 +26,8 @@ $shareUrl = get_base_url() . '/shared_matrix.php?token=' . $project['share_token
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo htmlspecialchars($project['name']); ?> - The Matrix</title>
+    <title><?php echo htmlspecialchars($project['name']); ?> - Plot Twist</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Three.js for 3D Matrix -->

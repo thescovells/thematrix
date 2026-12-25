@@ -1,6 +1,6 @@
 <?php
-$app_slug = 'thematrix';
-$page_title = 'About The Matrix';
+$app_slug = 'plot-twist';
+$page_title = 'About Plot Twist';
 require_once __DIR__ . '/header.php';
 ?>
 
@@ -12,7 +12,7 @@ require_once __DIR__ . '/header.php';
                 Averages hide the <span class="text-brand-orange">real debate.</span>
             </h2>
             <p class="text-xl text-gray-700 font-medium max-w-3xl">
-                The Matrix is an interactive 2D and 3D spatial scoring studio that lets teams evaluate ideas across bespoke dimensions, collect independent survey scores, and visualize exact consensus clouds—not just sterile averages.
+                Plot Twist is an interactive 2D and 3D spatial scoring studio that lets teams evaluate ideas across bespoke dimensions, collect independent survey scores, and visualize exact consensus clouds—not just sterile averages.
             </p>
         </div>
 
@@ -60,13 +60,13 @@ require_once __DIR__ . '/header.php';
         </div>
 
         <div class="pt-4 flex flex-wrap gap-4">
-            <a href="/thematrix/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
-                Launch The Matrix &rarr;
+            <a href="/plot-twist/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
+                Launch Plot Twist &rarr;
             </a>
-            <a href="/thematrix/manual.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
+            <a href="/plot-twist/manual.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
                 Read Facilitator Manual
             </a>
-            <a href="https://github.com/thescovells/thematrix" target="_blank" rel="noopener noreferrer" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest border-2 border-brand-dark hover:bg-brand-dark hover:text-white transition-colors">
+            <a href="https://github.com/thescovells/plot-twist" target="_blank" rel="noopener noreferrer" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest border-2 border-brand-dark hover:bg-brand-dark hover:text-white transition-colors">
                 View Source on GitHub
             </a>
         </div>

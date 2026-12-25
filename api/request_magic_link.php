@@ -133,24 +133,24 @@ try {
         $magicLinkUrl = get_base_url() . "/authenticate.php?email=" . urlencode($email) . "&token=" . $rawToken;
 
         // Compose email with BOTH the link and the 6-digit code
-        $subject = "Your Sign-In Link & Code - The Matrix";
+        $subject = "Your Sign-In Link & Code - Plot Twist";
         $message = "Hello,\n\n"
-                 . "You requested to sign in to The Matrix on scovell.xyz.\n\n"
+                 . "You requested to sign in to Plot Twist on scovell.xyz.\n\n"
                  . "Option 1: Click the link below to confirm your sign-in:\n"
                  . $magicLinkUrl . "\n\n"
                  . "Option 2: Or enter this 6-digit verification code on the sign-in screen:\n"
                  . "    " . substr($otpCode, 0, 3) . " " . substr($otpCode, 3, 3) . "\n\n"
                  . "(Valid for 15 minutes. If corporate security links pre-fetch links in your email, entering the 6-digit code directly ensures instant access without link scanner issues.)\n\n"
-                 . "The Matrix Team";
+                 . "Plot Twist Team";
 
         $domain = $_SERVER['HTTP_HOST'] ?? 'scovell.xyz';
-        $headers = "From: The Matrix <noreply@" . $domain . ">\r\n"
+        $headers = "From: Plot Twist <noreply@" . $domain . ">\r\n"
                  . "Reply-To: noreply@" . $domain . "\r\n"
                  . "X-Mailer: PHP/" . phpversion();
 
         $mailSent = @mail($email, $subject, $message, $headers);
 
-        error_log("[The Matrix Magic Link] Sent to $email: Code=$otpCode, URL=$magicLinkUrl");
+        error_log("[Plot Twist Magic Link] Sent to $email: Code=$otpCode, URL=$magicLinkUrl");
 
         $response = [
             'success' => true,
